@@ -1,5 +1,14 @@
 # API Documentation – HealthPal (Full Implemented Features)
 
+### 4. بنية URIs
+API Endpoints Structure:
+/api/v1/auth/login
+/api/v1/auth/register
+/api/v1/consultations
+/api/v1/sponsorships
+/api/v1/content
+/api/v1/weather 
+
 ## Group 1: Patient Care & Mental Health Support
 1.1 User Registration  
 1.2 User Login  
