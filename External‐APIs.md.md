@@ -2,10 +2,7 @@
 
 ## 1. Weather & Air Quality API
 - **Provider**: Open-Meteo (100% free, open-source, no API key required)
-- **Base URLs**:
-  - Geocoding: https://geocoding-api.open-meteo.com/v1/search
-  - Weather Forecast: https://api.open-meteo.com/v1/forecast
-  - Air Quality: https://air-quality-api.open-meteo.com/v1/air-quality
+
 - **Endpoints in HealthPal**:
   - GET `/api/v1/external/weather/{city}` → Current & forecast weather
   - GET `/api/v1/external/air-quality/{city}` → PM2.5, PM10, and other pollutants
