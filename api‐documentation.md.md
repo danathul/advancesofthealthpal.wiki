@@ -45,8 +45,7 @@
 4.4 Real-time Translation Service (LibreTranslate – Arabic ↔ English)
 
 ## Useful Links
-- Swagger UI (Live API Docs): http://localhost:8081/swagger-ui.html  
-- OpenAPI JSON: http://localhost:8081/v3/api-docs  
+- Swagger UI (Live API Docs):http://localhost:8081/swagger-ui/index.html
 - Postman Collection: `HealthPal API.postman_collection.json` (in repo root)
 
 ## API Endpoints Mapping (Real Endpoints – Dec 2025)
