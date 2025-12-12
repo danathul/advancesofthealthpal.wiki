@@ -31,11 +31,3 @@
 All external integrations are fully implemented and production-ready.
 
 ---
-
-**Pages (6)**  
-• [Home](../README.md)  
-• [api-documentation.md](api-documentation.md)  
-• [Architecture](Architecture.md)  
-• [Database-Schema.md](Database-Schema.md)  
-• [External-APIs.md](External-APIs.md) ← you are here  
-• [Testing.md](Testing.md)
