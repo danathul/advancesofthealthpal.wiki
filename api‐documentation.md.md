@@ -50,10 +50,5 @@
 - OpenAPI JSON: http://localhost:8081/v3/api-docs
 - Postman Collection: `HealthPal API.postman_collection.json` (in repo root)
 API Endpoints Structure:
-/api/v1/auth/login
-/api/v1/auth/register
-/api/v1/consultations
-/api/v1/sponsorships
-/api/v1/content
-/api/v1/weather
+
 All endpoints are under `/api/v1/` and fully documented in Swagger.
