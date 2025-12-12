@@ -86,10 +86,3 @@
 
 ---
 
-**Pages (6)**  
-• [Home](../README.md)  
-• [api-documentation.md](api-documentation.md) ← you are here  
-• [Architecture.md](Architecture.md)  
-• [Database-Schema.md](Database-Schema.md)  
-• [External-APIs.md](External-APIs.md)  
-• [Testing.md](Testing.md)
