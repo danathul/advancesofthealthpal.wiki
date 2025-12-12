@@ -2,7 +2,11 @@
 
 #   Database Schema 
 
+## Overview
+We use MySQL/PostgreSQL with JPA for object-relational mapping.
 
+### ERD Diagram
+<img width="1608" height="1599" alt="Untitled" src="https://github.com/user-attachments/assets/8ef7f678-6baa-42ba-8fa9-dbf3696aa986" />
 
 
 ## Core Tables
@@ -282,6 +286,6 @@
 - DEFAULT values for booleans and timestamps
 - ON DELETE CASCADE for dependent records
 
-<img width="1608" height="1599" alt="Untitled" src="https://github.com/user-attachments/assets/8ef7f678-6baa-42ba-8fa9-dbf3696aa986" />
+
 ---
 
