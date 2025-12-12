@@ -1,5 +1,5 @@
 
-<img width="1608" height="1599" alt="Untitled" src="https://github.com/user-attachments/assets/8ef7f678-6baa-42ba-8fa9-dbf3696aa986" />
+
 #   Database Schema 
 
 
@@ -282,5 +282,6 @@
 - DEFAULT values for booleans and timestamps
 - ON DELETE CASCADE for dependent records
 
+<img width="1608" height="1599" alt="Untitled" src="https://github.com/user-attachments/assets/8ef7f678-6baa-42ba-8fa9-dbf3696aa986" />
 ---
 
