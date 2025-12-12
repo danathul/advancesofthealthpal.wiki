@@ -1,19 +1,8 @@
+
+<img width="1608" height="1599" alt="Untitled" src="https://github.com/user-attachments/assets/8ef7f678-6baa-42ba-8fa9-dbf3696aa986" />
 #   Database Schema 
 
-## Entity-Relationship Overview
-```
-┌─────────┐       ┌─────────┐       ┌─────────────┐
-│  User   │───────│ Patient │───────│ Appointment │
-└─────────┘  1:1  └─────────┘  1:N  └─────────────┘
-     │                                      │
-     │ 1:1                                  │ 1:N
-     │                                      │
-┌─────────┐                           ┌─────────┐
-│ Doctor  │                           │ Message │
-└─────────┘                           └─────────┘
-```
 
-----------
 
 
 ## Core Tables
