@@ -22,3 +22,32 @@ text- Controllers: Handle HTTP requests, perform authentication/authorization (S
 - Strong production features (Actuator, Monitoring)
 - Easy integration with WebSocket and external APIs
 - Ideal for both academic and real-world production projects
+
+
+```
+┌─────────────────────────────────────┐
+│     Presentation Layer              │
+│  (REST Controllers + Swagger UI)    │
+└──────────────┬──────────────────────┘
+               │
+┌──────────────▼──────────────────────┐
+│      Service Layer (Business Logic) │
+│  - AuthService                      │
+│  - ConsultationService              │
+│  - SponsorshipService               │
+│  - ContentService                   │
+│  - WeatherService                   │
+└──────────────┬──────────────────────┘
+               │
+┌──────────────▼──────────────────────┐
+│   Repository Layer (Data Access)    │
+│  - JPA Repositories                 │
+└──────────────┬──────────────────────┘
+               │
+┌──────────────▼──────────────────────┐
+│         Database Layer              │
+│         MySQL 8.0                   │
+└─────────────────────────────────────┘
+```
+
+---
