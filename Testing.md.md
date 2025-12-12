@@ -6,7 +6,7 @@ All features are fully implemented and tested (December 2025)
 
 ### Option 1: Swagger UI (Recommended for Demo – No Installation Needed)
 Open in any browser:  
-http://localhost:8081/swagger-ui.html
+http://localhost:8081/swagger-ui/index.html
 
 - All endpoints are currently open (no JWT needed) for demo & evaluation
 - Grouped exactly as in the Wiki with clear numbering
