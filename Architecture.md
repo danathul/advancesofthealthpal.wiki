@@ -23,6 +23,9 @@ text- Controllers: Handle HTTP requests, perform authentication/authorization (S
 - Easy integration with WebSocket and external APIs
 - Ideal for both academic and real-world production projects
 
+### Challenges & Solutions
+- Real-time communication: Solved with WebSockets.
+- Scalability: Prepared for Docker deployment.
 
 ```
 ┌─────────────────────────────────────┐
