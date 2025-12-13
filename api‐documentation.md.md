@@ -36,7 +36,7 @@
 3.10 Create Medical Mission  
 3.11 View All Medical Missions  
 3.12 View Medical Mission Details  
-3.13 View Active Public Health Alerts  
+
 
 ## Group 4: External APIs & Integrations
 4.1 Get Current Weather for Any City  
